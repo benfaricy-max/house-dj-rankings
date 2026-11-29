@@ -2451,7 +2451,7 @@
     ],
     "trends_mom_12w": 0,
     "wikipedia_title": "Sidepiece (EDM Duo)",
-    "demand_index": 57,
+    "demand_index": 33,
     "demand_tier": null,
     "value_gap": null,
     "value_signal": null,
@@ -2513,7 +2513,8 @@
       }
     ],
     "artist_labels_updated": "2026-11-06T15:39:52.186Z",
-    "beatport_updated": "2026-11-18T17:00:26.294Z"
+    "beatport_updated": "2026-11-18T17:00:26.294Z",
+    "ra_slug": "sidepiece"
   },
   {
     "name": "Chris Stussy",
@@ -18817,7 +18818,7 @@
     "wikipedia_title": "Eric Prydz",
     "image": "https://cdn-images.dzcdn.net/images/artist/0adb6d9882303b2429a5ec930fbbd2f5/1000x1000-000000-80-0-0.jpg",
     "ra_slug": "ericprydz",
-    "demand_index": 58,
+    "demand_index": 59,
     "demand_tier": null,
     "value_gap": null,
     "value_signal": null,
@@ -26566,7 +26567,7 @@
     "image": "https://i.scdn.co/image/ab6761610000e5ebbc9d0179e9d2f6ca78a03fe7",
     "spotify_id": "39B7ChWwrWDs7zXlsu3MoP",
     "ra_slug": "sonnyfodera",
-    "demand_index": 51,
+    "demand_index": 50,
     "demand_tier": null,
     "value_gap": null,
     "value_signal": null,
@@ -28298,7 +28299,7 @@
     "image": "https://i.scdn.co/image/ab6761610000e5eb8436c7707f218912b3dc25a4",
     "spotify_id": "1uRVM0wBdtyEuU582EeKJM",
     "ra_slug": "notion",
-    "demand_index": 58,
+    "demand_index": 59,
     "demand_tier": null,
     "value_gap": null,
     "value_signal": null,
