@@ -29795,7 +29795,7 @@
       "basis": "estimate",
       "fee_confidence": "low"
     },
-    "demand_index": 45,
+    "demand_index": 44,
     "demand_tier": null,
     "value_gap": null,
     "value_signal": null,
@@ -30492,7 +30492,7 @@
       "basis": "estimate",
       "fee_confidence": "low"
     },
-    "demand_index": 61,
+    "demand_index": 53,
     "demand_tier": null,
     "value_gap": null,
     "value_signal": null,
@@ -30766,7 +30766,7 @@
       "basis": "estimate",
       "fee_confidence": "low"
     },
-    "demand_index": 57,
+    "demand_index": 55,
     "demand_tier": null,
     "value_gap": null,
     "value_signal": null,
@@ -30904,7 +30904,7 @@
       "basis": "estimate",
       "fee_confidence": "low"
     },
-    "demand_index": 49,
+    "demand_index": 51,
     "demand_tier": null,
     "value_gap": null,
     "value_signal": null,
