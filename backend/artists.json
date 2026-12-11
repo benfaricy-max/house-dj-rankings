@@ -5643,7 +5643,7 @@
     "wikipedia_title": "Dom Dolla",
     "image": "https://cdn-images.dzcdn.net/images/artist/64e51b9c69e898c15cf61e200e277a17/1000x1000-000000-80-0-0.jpg",
     "ra_slug": "domdolla",
-    "demand_index": 59,
+    "demand_index": 58,
     "demand_tier": null,
     "value_gap": null,
     "value_signal": null,
@@ -6270,7 +6270,7 @@
     "wikipedia_title": "Patrick Topping",
     "image": "https://cdn-images.dzcdn.net/images/artist/484d12729574ab2d90fe8b467f3b30ed/1000x1000-000000-80-0-0.jpg",
     "ra_slug": "patricktopping",
-    "demand_index": 47,
+    "demand_index": 48,
     "demand_tier": 3,
     "value_gap": -1,
     "value_signal": "premium",
@@ -18464,7 +18464,7 @@
     "demand_index": 70,
     "demand_tier": 5,
     "value_gap": 1,
-    "value_signal": "buy",
+    "value_signal": "strong-buy",
     "tl_weeks_charted": 0,
     "tl_chart_best": null,
     "tl_plays": 0,
@@ -18985,7 +18985,7 @@
   },
   {
     "name": "Mano Le Tough",
-    "spotify_id": "04KmByEP6icXVY0PvJaMMp",
+    "spotify_id": "6FP5RMcd9BWAO7N2n1RVmS",
     "youtube_channel_id": "UC7tOudBuNQ4hS5CtZbHC_Og",
     "soundcloud_permalink": "mano-le-tough",
     "album_count": 20,
@@ -19750,7 +19750,7 @@
     "wikipedia_title": "Kevin Saunderson",
     "image": "https://i.scdn.co/image/ab6761610000e5ebd57449d88165dfc7ab3eddf8",
     "ra_slug": "kevinsaunderson",
-    "demand_index": 58,
+    "demand_index": 57,
     "demand_tier": 3,
     "value_gap": 0,
     "value_signal": "fair",
@@ -27155,7 +27155,7 @@
     "image": "https://i.scdn.co/image/ab6761610000e5ebd31231e66c6ad0dad52c8721",
     "spotify_id": "7orlzf5LTqSnCzURkZFebN",
     "ra_slug": "kasst",
-    "demand_index": 52,
+    "demand_index": 53,
     "demand_tier": null,
     "value_gap": null,
     "value_signal": null,
@@ -29884,7 +29884,7 @@
       "basis": "estimate",
       "fee_confidence": "low"
     },
-    "demand_index": 50,
+    "demand_index": 51,
     "demand_tier": null,
     "value_gap": null,
     "value_signal": null,
@@ -30671,7 +30671,7 @@
       "basis": "estimate",
       "fee_confidence": "low"
     },
-    "demand_index": 39,
+    "demand_index": 40,
     "demand_tier": null,
     "value_gap": null,
     "value_signal": null,
@@ -30766,7 +30766,7 @@
       "basis": "estimate",
       "fee_confidence": "low"
     },
-    "demand_index": 55,
+    "demand_index": 51,
     "demand_tier": null,
     "value_gap": null,
     "value_signal": null,
@@ -30835,7 +30835,7 @@
       "basis": "estimate",
       "fee_confidence": "low"
     },
-    "demand_index": 63,
+    "demand_index": 62,
     "demand_tier": null,
     "value_gap": null,
     "value_signal": null,
@@ -30904,7 +30904,7 @@
       "basis": "estimate",
       "fee_confidence": "low"
     },
-    "demand_index": 51,
+    "demand_index": 52,
     "demand_tier": null,
     "value_gap": null,
     "value_signal": null,
@@ -31121,7 +31121,7 @@
       "basis": "estimate",
       "fee_confidence": "low"
     },
-    "demand_index": 42,
+    "demand_index": 43,
     "demand_tier": null,
     "value_gap": null,
     "value_signal": null,
@@ -32202,7 +32202,9 @@
   {
     "name": "Kiko",
     "manual_scene_score": 50,
-    "source": "beatport-discovery"
+    "source": "beatport-discovery",
+    "spotify_id": "4P2zZ1OLqeeKDLXc34Yfsv",
+    "image": "https://i.scdn.co/image/ab6761610000e5ebdf3552713b35467613b35736"
   },
   {
     "name": "M.O.S.",
