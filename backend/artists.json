@@ -18464,7 +18464,7 @@
     "demand_index": 70,
     "demand_tier": 5,
     "value_gap": 1,
-    "value_signal": "strong-buy",
+    "value_signal": "buy",
     "tl_weeks_charted": 0,
     "tl_chart_best": null,
     "tl_plays": 0,
